@@ -60,5 +60,6 @@ required-environments = [
   "sys_platform == 'linux' and platform_machine == 'x86_64'",
 ]
 conflicts = [[{ extra = "cpu" }, { extra = "cuda" }]]
-[tool.uv.extra-build-dependencies]
-vision = ["setuptools<81"]
+[tool.uv]
+build-constraint-dependencies=
+["setuptools<81"]
